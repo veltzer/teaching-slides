@@ -90,7 +90,8 @@ args = ["--config-path", "shared/shared-themes/biome-tokens.jsonc"]
 dep_inputs = ["shared/shared-themes/biome-tokens.jsonc", "shared/shared-themes/design-tokens.grit", "package.json"]
 
 [processor.checker.zspell]
-src_dirs = ["marp"]
+src_dirs = ["marp", "doc"]
+src_files = ["CLAUDE.md", "README.md"]
 
 [processor.generator.ipdfunite]
 src_dirs = ["marp/courses"]
