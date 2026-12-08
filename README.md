@@ -21,12 +21,12 @@ version: 0.0.1
 
 ## Slide numbers
 
-- Currently there are 145 courses in this repo.
+- Currently there are 146 courses in this repo.
 - Currently there are 52 lectures in this repo.
 - Currently there are 1695 marp files in this repo.
-- Currently there are 40854 marp slides in this repo.
+- Currently there are 41119 marp slides in this repo.
 - Currently there are 5518 SVG diagrams in this repo.
-- Currently there are 1046 tables in this repo.
+- Currently there are 1055 tables in this repo.
 
 ## contact me
 

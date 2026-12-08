@@ -356,6 +356,7 @@ Tracks the work of writing slide materials for syllabi in `../teaching-syllabi/`
 - [x] bash
 - [x] c
 - [x] c++
+    - [x] cpp_in_the_age_of_ai — 8 chapters + title; 24h intermediate; 26 SVGs + title; build clean
 - [ ] clojure
 - [ ] cobol
 - [ ] crystal
